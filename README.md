@@ -1,6 +1,6 @@
 # 🏥 Sistema de Triagem Médica
 
-![Linguagem](https://img.shields.io/badge/linguagem-C-blue)
+[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
 ![Finalidade](https://img.shields.io/badge/finalidade-acad%C3%AAmica-green)
 
 Sistema de gerenciamento de pacientes e realização de triagens médicas, desenvolvido em **C** e executado no terminal.
