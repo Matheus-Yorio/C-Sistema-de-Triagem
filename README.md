@@ -1,95 +1,108 @@
-# C-Sistema-de-Triagem
-🏥Sistema de Triagem Médica
+# 🏥 Sistema de Triagem Médica
 
-Sobre o projeto
+![Linguagem](https://img.shields.io/badge/linguagem-C-blue)
+![Finalidade](https://img.shields.io/badge/finalidade-acad%C3%AAmica-green)
 
-Este projeto consiste em um sistema de gerenciamento de pacientes e realização de triagens médicas, desenvolvido na linguagem C.
+Sistema de gerenciamento de pacientes e realização de triagens médicas, desenvolvido em **C** e executado no terminal.
+
+## 📖 Sobre o projeto
 
 O objetivo é simular o funcionamento de um sistema de triagem, permitindo cadastrar pacientes, registrar informações sobre seu estado de saúde, classificar o nível de prioridade do atendimento e gerar relatórios com os dados das triagens realizadas.
 
+> ⚠️ **Aviso:** este sistema possui finalidade exclusivamente acadêmica e não deve ser utilizado para diagnósticos ou decisões médicas reais.
 
+## ⚙️ Funcionalidades
 
-⚙️Funcionalidades
+O sistema possui um menu interativo com as seguintes opções:
 
-O sistema possui um menu interativo com as seguintes funcionalidades:
+### 1. Cadastrar paciente
 
-1. Cadastrar paciente
-Permite registrar um novo paciente, armazenando:
+Registra um novo paciente, armazenando:
+
 - ID de identificação;
 - Nome;
 - Idade.
 
-O sistema realiza algumas validações:
-- O ID deve ser maior que zero.
-- Não são permitidos IDs duplicados.
-- O nome não pode estar vazio.
+Validações realizadas:
+
+- O ID deve ser maior que zero;
+- Não são permitidos IDs duplicados;
+- O nome não pode estar vazio;
 - A idade deve estar entre 0 e 120 anos.
 
+### 2. Registrar triagem
 
-2. Registrar triagem
-Permite realizar a triagem de um paciente já cadastrado, utilizando seu ID.
+Realiza a triagem de um paciente já cadastrado, utilizando seu ID. São solicitadas:
 
-São solicitadas as seguintes informações:
 - Temperatura corporal;
 - Nível de dor (de 0 a 10).
 
-Após o preenchimento, o sistema classifica automaticamente o paciente de acordo com os seguintes critérios:
+Em seguida, o sistema classifica automaticamente o paciente:
 
+| Prioridade | Critério |
+|---|---|
+| 🔴 **Emergência** | Temperatura ≥ 39 °C **ou** dor ≥ 9 |
+| 🟠 **Muito urgente** | Temperatura ≥ 38 °C **ou** dor ≥ 7 |
+| 🟡 **Urgente** | Dor ≥ 5 |
+| 🟢 **Pouco urgente** | Nenhum dos critérios anteriores é atendido |
 
-Emergência - Temperatura igual ou superior a 39°C ou dor igual ou superior a 9. 
-Muito urgente - Temperatura igual ou superior a 38°C ou dor igual ou superior a 7. 
-Urgente - Dor igual ou superior a 5. |
-Pouco urgente - Quando nenhum dos critérios anteriores é atendido.
+### 3. Consultar paciente
 
+Pesquisa um paciente pelo ID e exibe:
 
-3. Consultar paciente
-Permite pesquisar um paciente pelo seu ID e visualizar:
 - Nome;
 - Idade;
 - Situação da triagem.
 
-Caso o ID não exista, o sistema informa que o paciente não foi encontrado.
+Se o ID não existir, o sistema informa que o paciente não foi encontrado.
 
+### 4. Relatório
 
-4. Relatório
-Apresenta informações gerais sobre os pacientes cadastrados e as triagens realizadas.
+Apresenta informações gerais sobre os pacientes cadastrados e as triagens realizadas:
 
-O relatório exibe:
-- Quantidade de pacientes registrados.
-- Quantidade de triagens realizadas.
-- Quantidade de pacientes classificados em cada nível de prioridade.
+- Quantidade de pacientes registrados;
+- Quantidade de triagens realizadas;
+- Quantidade de pacientes em cada nível de prioridade.
 
+### 5. Encerrar
 
-5. Encerrar
 Finaliza a execução do programa.
 
+## 💻 Tecnologias utilizadas
 
+- Linguagem **C**
+- `stdio.h` — entrada e saída de dados
+- `string.h` — manipulação de strings
 
-💻 Tecnologias utilizadas
+## 🗂️ Estrutura do projeto
 
-- Linguagem C;
-- Biblioteca stdio.h para entrada e saída de dados.
-- Biblioteca string.h para manipulação de strings.
+O programa utiliza vetores paralelos para armazenar as informações dos pacientes:
 
+| Vetor | Conteúdo |
+|---|---|
+| `IDs` | Identificação dos pacientes |
+| `nomes` | Nome dos pacientes |
+| `idades` | Idade dos pacientes |
+| `temperaturas` | Temperatura corporal |
+| `dores` | Nível de dor |
+| `prioridades` | Classificação da triagem |
 
+O sistema comporta até **50 pacientes** (valor que pode ser alterado mudando o tamanho dos vetores).
 
-🗂️ Estrutura do projeto
+## 🚀 Como executar
 
-O programa utiliza vetores para armazenar as informações dos pacientes:
+Com o GCC instalado, compile e execute pelo terminal:
 
-IDs - Identificação dos pacientes
-nomes - Nome dos pacientes
-idades - Idade dos pacientes
-temperaturas - Temperatura corporal
-dores - Nível de dor
-prioridades - Classificação da triagem
+```bash
+gcc triagem.c -o triagem
+./triagem
+```
 
-O sistema possui capacidade para armazenar até 50 pacientes (o que pode ser mudado alterando o tamanho do vetor)
+> No Windows, execute com `triagem.exe`.
 
+## 📚 Objetivo acadêmico
 
-📚 Objetivo acadêmico
-
-O projeto foi desenvolvido com o objetivo de aplicar conceitos fundamentais da programação estruturada utilizando a linguagem C, incluindo:
+O projeto foi desenvolvido para aplicar conceitos fundamentais da programação estruturada em C, incluindo:
 
 - Variáveis e tipos de dados;
 - Vetores;
@@ -99,13 +112,6 @@ O projeto foi desenvolvido com o objetivo de aplicar conceitos fundamentais da p
 - Manipulação de strings;
 - Entrada e saída de dados.
 
+## 🤖 Referências e ferramentas de apoio
 
-Observação: Este sistema possui finalidade exclusivamente acadêmica e não deve ser utilizado para diagnósticos ou decisões médicas reais.
-
-
-🤖Referências e ferramentas de apoio
-
-+ ChatGPT (OpenAI)
-
-- Utilizado como ferramenta de apoio aos estudos.
-- Auxiliando na compreensão de conceitos da linguagem C e no aprendizado da biblioteca string.h, exclusivamente suas funções de manipulação de strings.
+- **ChatGPT (OpenAI)** — utilizado como apoio aos estudos, auxiliando na compreensão de conceitos da linguagem C e no aprendizado da biblioteca `string.h`, exclusivamente suas funções de manipulação de strings.
