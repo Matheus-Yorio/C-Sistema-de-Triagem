@@ -7,7 +7,7 @@ Sistema de gerenciamento de pacientes e realização de triagens médicas, desen
 
 ## 📖 Sobre o projeto
 
-O objetivo é simular o funcionamento de um sistema de triagem, permitindo cadastrar pacientes, registrar informações sobre seu estado de saúde, classificar o nível de prioridade do atendimento e gerar relatórios com os dados das triagens realizadas.
+O objetivo é simular o funcionamento de um sistema básico de triagem, permitindo cadastrar pacientes, registrar informações sobre seu estado de saúde, classificar o nível de prioridade do atendimento e gerar relatórios com os dados das triagens realizadas.
 
 > ⚠️ **Aviso:** este sistema possui finalidade exclusivamente acadêmica e não deve ser utilizado para diagnósticos ou decisões médicas reais.
 
